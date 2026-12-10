@@ -1,0 +1,63 @@
+.page {
+  --salon-plum: #3d1a2e;
+  --salon-rose: #b76e79;
+  --salon-cream: #fff8f2;
+  --salon-charcoal: #231a1e;
+  --salon-border: #eadce4;
+
+  min-height: 100vh;
+  background-color: var(--salon-cream);
+  color: var(--salon-charcoal);
+}
+
+.title,
+.sections h2 {
+  color: var(--salon-plum);
+  font-family: var(--font-display, Georgia, serif);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  line-height: 1.75;
+}
+
+.bookingCard,
+.sections > section {
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--salon-border);
+  border-radius: 1.25rem;
+  background-color: #fff;
+}
+
+.bookingCard {
+  border-top: 3px solid var(--salon-rose);
+  box-shadow: 0 12px 32px rgb(61 26 46 / 8%);
+}
+
+.bookingCard h2 {
+  color: var(--salon-plum);
+}
+
+.sections > section {
+  margin-top: 0;
+}
+
+.sections h2 {
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.page :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--salon-plum);
+  outline-offset: 4px;
+}
