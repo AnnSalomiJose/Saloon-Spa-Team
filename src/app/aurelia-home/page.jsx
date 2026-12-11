@@ -19,6 +19,11 @@ export const metadata = {
 };
 
 export default function AureliaHomePage() {
+  const therapists = SEED_THERAPISTS.map((therapist) => ({
+    ...therapist,
+    photoUrl: "/images/therapist-1.jpg",
+  }));
+
   return (
     <>
       <Navbar />
@@ -28,7 +33,7 @@ export default function AureliaHomePage() {
         treatments={SEED_TREATMENTS}
         packages={SEED_PACKAGES}
         branches={SEED_BRANCHES}
-        therapists={SEED_THERAPISTS}
+        therapists={therapists}
         galleryItems={SEED_GALLERY}
       />
 
